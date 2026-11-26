@@ -1,0 +1,7 @@
+<!doctype html><html><body><h1>Contact</h1>
+<form onsubmit="event.preventDefault(); document.body.innerHTML='Thank you!'">
+  <input name="name" placeholder="Name"><input type="email" name="email" placeholder="Email">
+  <input type="tel" name="phone" placeholder="Phone"><textarea name="message" placeholder="Message"></textarea>
+  <iframe src="/recaptcha/api2/anchor?k=test&size=normal" width="304" height="78"></iframe>
+  <button type="submit">Send</button>
+</form></body></html>

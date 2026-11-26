@@ -1,0 +1,7 @@
+<!doctype html><html><body><h1>Contact us</h1>
+<form novalidate onsubmit="event.preventDefault(); const t=document.getElementById('ton'); if(!t.value){document.getElementById('err').textContent='This field is required.'} else {document.body.innerHTML='Thank you!'}">
+  <input name="name" placeholder="Name"><input type="email" name="email" placeholder="Email"><input type="tel" name="phone" placeholder="Phone">
+  <label for="ton">Unit tonnage *</label><input id="ton" name="tonnage" required>
+  <span id="err"></span>
+  <button type="submit">Send</button>
+</form></body></html>

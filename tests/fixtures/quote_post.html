@@ -1,0 +1,17 @@
+<!doctype html><html><head><title>Free Estimate</title></head><body>
+<h1>Request a free estimate</h1>
+<form method="post" action="/submit">
+  <input name="first_name" placeholder="First Name" required>
+  <input name="last_name" placeholder="Last Name" required>
+  <input type="email" name="email" placeholder="Email Address" required>
+  <input type="tel" name="phone" placeholder="Phone Number" required>
+  <input name="zip" placeholder="Zip Code">
+  <label for="svc">Service needed</label>
+  <select id="svc" name="service" required><option value="">Select a service</option><option value="repair">AC Repair</option><option value="replace">AC Replacement / New System</option><option value="maint">Maintenance</option></select>
+  <label for="src">How did you hear about us?</label>
+  <select id="src" name="source"><option value="">--</option><option>Yelp</option><option>Google</option><option>Friend</option></select>
+  <label><input type="checkbox" name="consent" required> I agree to be contacted by phone or text</label>
+  <textarea name="details" placeholder="Project details"></textarea>
+  <input type="text" name="hp_field" style="display:none">
+  <button type="submit">Get My Free Quote</button>
+</form></body></html>

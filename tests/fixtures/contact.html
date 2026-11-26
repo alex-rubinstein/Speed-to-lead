@@ -1,0 +1,11 @@
+<!doctype html><html><head><title>Contact Sunny Air</title></head><body>
+<h1>Contact us</h1><p>Office: 305-555-0142</p>
+<form id="contact" onsubmit="event.preventDefault(); this.style.display='none'; document.getElementById('ok').style.display='block';">
+  <label for="n">Your Name *</label><input id="n" name="your-name" required>
+  <label for="e">Email *</label><input id="e" type="email" name="your-email" required>
+  <label for="p">Phone</label><input id="p" type="tel" name="your-phone">
+  <label for="m">How can we help?</label><textarea id="m" name="your-message"></textarea>
+  <button type="submit">Send Message</button>
+</form>
+<div id="ok" style="display:none">Thank you for your message. It has been sent.</div>
+</body></html>

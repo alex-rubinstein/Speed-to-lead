@@ -1,0 +1,15 @@
+# What breaks at 5,000 companies — and how to fix it
+
+| Limit | What happened in the test | Impact at 5,000 | Next steps to fix it |
+|---|---|---|---|
+| **CAPTCHAs** | 6 of 15 websites require a CAPTCHA. The tool prepares the submission; a person only solves the CAPTCHA. | ~1,500 forms would need a person. | Switch these companies to another channel automatically (AI voice call, SMS or chat widget). Keep a human queue only where the web form must be measured. |
+| **Phone inputs** | The 6 calls were made by a person from the Allo app, with the tool's script. Times and outcomes were logged automatically. | ~1,250 manual calls. | Outbound AI voice agent with the same script; SMS for mobile numbers once registered with US carriers (10DLC). |
+| **Collecting responses** | Allo's API is not available on free trials: responses were read in the web app, then through the API. All 20 calls and texts from the companies were found. | Thousands of calls and texts: pulling them every few minutes adds delay and API load. | Allo webhooks: every call and text is recorded as it arrives. |
+| **One callback number** | All companies called back the same number. Each call and text was matched by caller number, a first name unique to the company, or the AI receptionist's notes: 20 of 20 identified. | Names and notes become ambiguous. | A pool of numbers (one per ~25 companies) and one email address per company. |
+| **AI call screener** | 5 callbacks hung up during the automated greeting. All were identified by their number. | Part of the callbacks lose their context. | Tune the screener (shorter, more natural greeting) or use voicemail with transcription, and test both. |
+| **Website variety** | Popups, embedded form builders, multi-step forms, phone masks and country pickers all appeared in 15 sites. The tool handles them. | New variants every week. | Rules per form platform, a dry run before each batch, a review queue for failures. |
+| **Speed** | One browser, one site at a time (~1 min per site). | ~3.5 days for 5,000 sites. | A job queue with 10–20 browsers in parallel. |
+| **Prospect realism** | 2 companies did not serve the prospect's neighborhood. Every company received the same request. | More "out of area" answers; repeated requests noticed by shared call centers. | Place the prospect in each company's service area; rotate several request templates. |
+| **Number reputation** | No issue with 20 companies. | High call volume gets numbers flagged "Spam Likely", which lowers callbacks. | Register the caller name, cap calls per number per day, monitor spam flags. |
+| **Comparability** | All contacts were made on one Monday, between 11:30 and 13:15 (Miami time). | Response times vary by day and hour; Florida has two time zones. | Contact every company in comparable local time slots and report results by slot. |
+| **Ethics & legal** | No appointment booked, no full address given. | 5,000 fake leads take real time from small businesses. | Short measurement window, then a polite "we found someone, thanks"; legal review (TCPA, Florida law) before AI calling. |

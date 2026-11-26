@@ -1,0 +1,21 @@
+company,input,contact_method,contact_succeeded,contact_status,contact_time,first_callback,first_text_back,first_email_back,response_delay_min,response_channel,first_human_delay_min,first_human_channel,answered_live,prospect_name,form_platform,site_tools,notes,llm_cost_usd
+Company 1,website,form,yes,success,2026-10-12 11:28,,,,,,,,,Laura Carter,Contact Form 7,,confirmation text: Thank you; no response after 43 h,0.015
+Company 2,website,form,yes,success,2026-10-12 11:28,,,,,,,,,Derek Carter,"GoDaddy Builder, Gravity Forms, ServiceTitan",ServiceTitan,confirmation text: Thanks; no response after 43 h,0.0097
+Company 3,website,form,yes,success,2026-10-12 12:45,,,,,,,,,Megan Carter,,,finished by hand (CAPTCHA); no response after 42 h,0.0408
+Company 4,website,form,yes,success,2026-10-12 12:59,2026-10-12 12:59,2026-10-12 12:59,2026-10-12 12:59,0.1,sms (auto),0.4,call,,Trevor Carter,,,finished by hand (CAPTCHA),0.0319
+Company 5,website,form,yes,success,2026-10-12 13:00,2026-10-12 13:08,2026-10-12 13:00,2026-10-12 13:00,0.0,email (auto),8.3,call,,Rachel Carter,,,finished by hand (CAPTCHA),0.0309
+Company 6,website,form,yes,success,2026-10-12 11:31,2026-10-12 16:02,,,271.6,call,271.6,call,,Wesley Carter,Housecall Pro,Housecall Pro,confirmation text: Message Sent,0.0241
+Company 7,website,form,yes,success,2026-10-12 13:01,2026-10-12 16:28,,2026-10-12 14:42,100.7,email,100.7,email,,Nicole Carter,,,finished by hand (CAPTCHA),0.0329
+Company 8,website,form,yes,success,2026-10-12 13:01,,,,,,,,,Grant Carter,,,finished by hand (CAPTCHA); no response after 42 h,0.0129
+Company 9,website,form,yes,success,2026-10-12 11:33,2026-10-12 11:36,,,2.5,call,2.5,call,,Amanda Carter,"GoHighLevel, Gravity Forms",Angi,no confirmation shown on the page; confirmed by the company's callback 2.5 min later,0.0309
+Company 10,website,form,yes,success,2026-10-12 13:03,,,,,,,,,Colin Carter,,,finished by hand (no confirmation from the site); no response after 42 h,0.0169
+Company 11,website,form,yes,success,2026-10-12 11:37,2026-10-12 11:38,,,0.7,call,0.7,call,,Heather Carter,"Contact Form 7, Jobber",Jobber,confirmation text: Thank You,0.0242
+Company 12,website,form,yes,success,2026-10-12 11:38,2026-10-12 12:04,2026-10-12 11:38,,0.1,sms (auto),26.5,call,,Spencer Carter,"GoHighLevel, HubSpot",,confirmation text: Thank you,0.0421
+Company 13,website,form,yes,success,2026-10-12 11:38,,,2026-10-12 11:38,0.1,email (auto),,,,Vanessa Carter,,,confirmation text: Thanks,0.0201
+Company 14,website,call,yes,success,2026-10-12 13:13,,,,,,,,no,Garrett Carter,,,call outcome: voicemail; no response after 41 h,0.0244
+Company 15,website,form,yes,success,2026-10-12 11:39,2026-10-12 13:22,,,102.8,call,102.8,call,,Brooke Carter,"Jobber, Squarespace, WPForms, Webflow, Weebly","Angi, Intercom, Jobber, Podium",confirmation text: Thank you,0.0134
+Company 16,phone number,call,yes,success,2026-10-12 12:14,,,,0,live answer,0,live answer,yes,Dustin Carter,,,call outcome: answered live,0.0063
+Company 17,phone number,call,yes,success,2026-10-12 12:20,2026-10-12 12:35,2026-10-12 12:34,,0,live answer,0,live answer,yes,John Carter,,,call outcome: answered live,0.0177
+Company 18,phone number,call,yes,success,2026-10-12 12:23,,,,0,live answer,0,live answer,yes,Preston Carter,,,call outcome: answered live,0.0046
+Company 19,phone number,call,yes,success,2026-10-12 12:26,,,,0,live answer,0,live answer,yes,Bradley Carter,,,call outcome: answered live,0.0058
+Company 20,phone number,call,yes,success,2026-10-12 12:35,,,,,,,,no,Russell Carter,,,call outcome: voicemail; no response after 42 h,0.0075

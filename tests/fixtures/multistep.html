@@ -1,0 +1,9 @@
+<!doctype html><html><body><h1>Get a quote in 2 steps</h1>
+<form onsubmit="event.preventDefault(); document.body.innerHTML='<h2>Your request has been received!</h2>'">
+  <div id="s1"><label for="z">Your zip code</label><input id="z" name="zip" required>
+    <button type="button" onclick="document.getElementById('s1').style.display='none';document.getElementById('s2').style.display='block'">Next</button></div>
+  <div id="s2" style="display:none">
+    <input name="name" placeholder="Name"><input type="tel" name="phone" placeholder="Phone">
+    <input type="email" name="email" placeholder="Email"><textarea name="msg" placeholder="Tell us about your project"></textarea>
+    <button type="submit">Submit Request</button></div>
+</form></body></html>

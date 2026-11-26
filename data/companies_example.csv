@@ -1,0 +1,3 @@
+id,name,input_type,website,phone,area,why
+E01,Example Cooling Co,website,https://example.com/,(305) 555-0100,Miami 33101,example row: a business that agreed to be measured
+E02,Sample Air Services,phone,,(305) 555-0101,Miami 33101,example row: phone-only input
